@@ -25,9 +25,9 @@ This project aims to provide students with a digital platform to browse products
 
 This project was developed as a group project by:
 
-1. **Your Name** – [GitHub Username](https://github.com/your-username)
-2. **Member 2** – [GitHub Username](https://github.com/username)
-3. **Member 3** – [GitHub Username](https://github.com/username)
+1. **Muhammed Sinan T** – [sin4n-t](https://github.com/sin4n-t)
+2. **Mohammed Adib Fahad** – [adib0077](https://github.com/adib0077)
+3. **Adwaith C** – [adwaith808](https://github.com/adwaith808)
 
 ## Institution
 
